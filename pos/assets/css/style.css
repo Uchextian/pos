@@ -1,0 +1,61 @@
+/* font sizes */
+.fs-7{
+    font-size: 13px;
+}
+body {
+    background-color: #f4f6f9;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.app-header {
+    background: #9fd6e8;
+}
+
+.icon-nav {
+    display: flex;
+    /* justify-content: space-around; */
+    background: #fff;
+    padding: 10px 0;
+}
+
+.icon-nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    color: #333;
+    text-decoration: none;
+}
+
+.icon-nav i {
+    font-size: 18px;
+}
+
+.icon-nav a:hover {
+    color: #0d6efd;
+}
+.icon-nav a.active {
+      background: #fff;
+      color: #f82941;
+    }
+
+/* Table */
+.table-scroll {
+    max-height: 70vh;      /* or 400px / 500px */
+    overflow-y: auto;      /* vertical scrolling */
+    overflow-x: auto;      /* keep horizontal scroll */
+}
+.table-scroll thead th {
+    position: sticky;
+    top: 0;
+    background: #f8f9fa;
+    z-index: 2;
+}
+
+
+
+
+
+
+
+
